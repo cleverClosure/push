@@ -7,283 +7,125 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		02BBBA6D553E67C1026B165B4BFF72AA /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CBCD5169B524477639A9A41855A47F99 /* QuartzCore.framework */; };
-		0BA05826C78A36A3D348440FF97BD3A6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 950B64BEB39CC506B65115EE95302D64 /* Foundation.framework */; };
-		0F15C583AC48EA543C92AC2F369FAFC0 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49F545AB76C9016ECAD7D83A1129E704 /* UIKit.framework */; };
-		0FB294FF588DD122AD5D540F07B78667 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 950B64BEB39CC506B65115EE95302D64 /* Foundation.framework */; };
-		2B09B44A046D5700C1BCBF4E4F237DFD /* SAConfettiView-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 41B07742AE94E20D9835EC141E3B8525 /* SAConfettiView-dummy.m */; };
-		65FE344CF109E88FA712681AAEEB7C75 /* diamond.png in Resources */ = {isa = PBXBuildFile; fileRef = 82AFA6E6A4F900730D7423EB8E7F0524 /* diamond.png */; };
-		7190DFF8F620C919808661A32B51C9A5 /* Pods-BtnProto-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C807C2AC630C7AEAC459E384FD77AF4 /* Pods-BtnProto-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		8BFB79A61072A8FCCA1207D3282F2606 /* star.png in Resources */ = {isa = PBXBuildFile; fileRef = E5CB0F34F1DDE6BE2466083402CEC44F /* star.png */; };
-		ABB63E59A2979ED4F2B2497816622372 /* Pods-BtnProto-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 05943464DBACFCAC36C49F1D8904D7DF /* Pods-BtnProto-dummy.m */; };
-		BC82831E158BED1EAD6B2A5A322754C3 /* SAConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CA268E70AA58B9E6DA387F827F06CCC /* SAConfettiView.swift */; };
-		DF3348D74A7EC3F9236DFE576AE8CF92 /* confetti.png in Resources */ = {isa = PBXBuildFile; fileRef = A4FFB666CFDD14A130B46ECDAB6D1F87 /* confetti.png */; };
-		E55265C877D73F6B1D022794340DC9D6 /* SAConfettiView.bundle in Resources */ = {isa = PBXBuildFile; fileRef = E94B64C2BD13E14D90FC9CA3977F42AF /* SAConfettiView.bundle */; };
-		EAEDC21885FBB482FC6217CF5DFB25B3 /* triangle.png in Resources */ = {isa = PBXBuildFile; fileRef = 224A631C8EF49585C97532315B8693DD /* triangle.png */; };
-		F8617B911AE350986CD115D328EBD69C /* SAConfettiView-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8913CD23D5A9318E425A555DDF0A5A22 /* SAConfettiView-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		01B6383FDE3E02B211A8EF158DA1CAE8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		139C509B6D71D0DCF46DCEB653B2A71A /* Pods-BtnProto-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 31B9846D513F48718F35CA5DE916A360 /* Pods-BtnProto-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5BA76067EF967575EDBFF85994E36065 /* Pods-BtnProto-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F9CB85F83A0563DCD04FCB32B0971177 /* Pods-BtnProto-dummy.m */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXContainerItemProxy section */
-		8CAB98346984204FAB774D0606820155 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = DEF5EC9A82178D0D695682390F2DE2F1;
-			remoteInfo = SAConfettiView;
-		};
-		A27AD697FC1C902B9C90216BDB407C9F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 1E488B4A8341D4A1374B44B7D0191BC4;
-			remoteInfo = "SAConfettiView-SAConfettiView";
-		};
-/* End PBXContainerItemProxy section */
-
 /* Begin PBXFileReference section */
-		04CE18417765BE6BD9FC08611E659780 /* Pods-BtnProto-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-BtnProto-Info.plist"; sourceTree = "<group>"; };
-		05943464DBACFCAC36C49F1D8904D7DF /* Pods-BtnProto-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-BtnProto-dummy.m"; sourceTree = "<group>"; };
-		1BE8BC13699D8302F2892BFD90085798 /* Pods-BtnProto.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-BtnProto.debug.xcconfig"; sourceTree = "<group>"; };
-		224A631C8EF49585C97532315B8693DD /* triangle.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = triangle.png; path = Pod/Assets/triangle.png; sourceTree = "<group>"; };
-		22E351CD76CB8B0B2C1BD692050382FB /* SAConfettiView-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SAConfettiView-Info.plist"; sourceTree = "<group>"; };
-		24880FA1D012FC93A5F8EA9BD5DAD9F8 /* Pods-BtnProto.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-BtnProto.release.xcconfig"; sourceTree = "<group>"; };
-		38A37B8EE08C024E64C54526A44570BB /* Pods_BtnProto.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_BtnProto.framework; path = "Pods-BtnProto.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
-		3CA268E70AA58B9E6DA387F827F06CCC /* SAConfettiView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SAConfettiView.swift; path = Pod/Classes/SAConfettiView.swift; sourceTree = "<group>"; };
-		41B07742AE94E20D9835EC141E3B8525 /* SAConfettiView-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SAConfettiView-dummy.m"; sourceTree = "<group>"; };
-		421CE7A46461C796F11C36E056D59007 /* Pods-BtnProto.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-BtnProto.modulemap"; sourceTree = "<group>"; };
-		49F545AB76C9016ECAD7D83A1129E704 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.2.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
-		4CFF2E4058F858816365EC642C6DD990 /* SAConfettiView.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SAConfettiView.framework; path = SAConfettiView.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		72122B5D3BE0CA7B73E5DDDEF10A8C4C /* SAConfettiView-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SAConfettiView-prefix.pch"; sourceTree = "<group>"; };
-		82AFA6E6A4F900730D7423EB8E7F0524 /* diamond.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = diamond.png; path = Pod/Assets/diamond.png; sourceTree = "<group>"; };
-		8913CD23D5A9318E425A555DDF0A5A22 /* SAConfettiView-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SAConfettiView-umbrella.h"; sourceTree = "<group>"; };
-		8C807C2AC630C7AEAC459E384FD77AF4 /* Pods-BtnProto-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-BtnProto-umbrella.h"; sourceTree = "<group>"; };
-		8E1675774EB8999C3AEA83C000D741C9 /* Pods-BtnProto-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-BtnProto-acknowledgements.plist"; sourceTree = "<group>"; };
-		950B64BEB39CC506B65115EE95302D64 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.2.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		069CB7D4CE3B3BB8825075F49AC0667A /* Pods-BtnProto.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-BtnProto.debug.xcconfig"; sourceTree = "<group>"; };
+		31B9846D513F48718F35CA5DE916A360 /* Pods-BtnProto-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-BtnProto-umbrella.h"; sourceTree = "<group>"; };
+		3216203650FD3D8312EB0314A6F19B67 /* Pods-BtnProto.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-BtnProto.modulemap"; sourceTree = "<group>"; };
+		36AEE13AF038CC76B1CC75D086D1E7A5 /* Pods-BtnProto-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-BtnProto-Info.plist"; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		38A37B8EE08C024E64C54526A44570BB /* Pods-BtnProto */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-BtnProto"; path = Pods_BtnProto.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4483809AEA9A6ED3EF4AF321A78DCE74 /* Pods-BtnProto-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-BtnProto-acknowledgements.plist"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		A4FFB666CFDD14A130B46ECDAB6D1F87 /* confetti.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = confetti.png; path = Pod/Assets/confetti.png; sourceTree = "<group>"; };
-		C966EDB8786158DD474BEF2496B388D7 /* SAConfettiView.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SAConfettiView.modulemap; sourceTree = "<group>"; };
-		CBCD5169B524477639A9A41855A47F99 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.2.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
-		D3EF95357E3247EBC16D121F5F0559A8 /* SAConfettiView.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SAConfettiView.xcconfig; sourceTree = "<group>"; };
-		D4F5F7AEDAEE6E6B0A5A09251424E4E7 /* Pods-BtnProto-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-BtnProto-frameworks.sh"; sourceTree = "<group>"; };
-		E5CB0F34F1DDE6BE2466083402CEC44F /* star.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = star.png; path = Pod/Assets/star.png; sourceTree = "<group>"; };
-		E94B64C2BD13E14D90FC9CA3977F42AF /* SAConfettiView.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = SAConfettiView.bundle; path = "SAConfettiView-SAConfettiView.bundle"; sourceTree = BUILT_PRODUCTS_DIR; };
-		EE1C068C00F69373A5034C08B4EAEF76 /* ResourceBundle-SAConfettiView-SAConfettiView-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-SAConfettiView-SAConfettiView-Info.plist"; sourceTree = "<group>"; };
-		EE93EBDEA2AFA0EEB13E9A77AEA50DC0 /* Pods-BtnProto-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-BtnProto-acknowledgements.markdown"; sourceTree = "<group>"; };
+		C312204D0CD11B3C826B865136B94546 /* Pods-BtnProto.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-BtnProto.release.xcconfig"; sourceTree = "<group>"; };
+		E94BC45B8F64EA07CD55F11910F68A11 /* Pods-BtnProto-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-BtnProto-acknowledgements.markdown"; sourceTree = "<group>"; };
+		F9CB85F83A0563DCD04FCB32B0971177 /* Pods-BtnProto-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-BtnProto-dummy.m"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		44C960AE1FF7DAAA0835732B58EE448D /* Frameworks */ = {
+		AA8F10A2C914B09FA1F0F649A8B76B94 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0BA05826C78A36A3D348440FF97BD3A6 /* Foundation.framework in Frameworks */,
-				02BBBA6D553E67C1026B165B4BFF72AA /* QuartzCore.framework in Frameworks */,
-				0F15C583AC48EA543C92AC2F369FAFC0 /* UIKit.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		49DD411DC1625B344663D43A81C15D17 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		9E7031E22B733DCB53F8ADABA7AF907A /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0FB294FF588DD122AD5D540F07B78667 /* Foundation.framework in Frameworks */,
+				01B6383FDE3E02B211A8EF158DA1CAE8 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		03C5C200A0787E300053CFA8F53CA094 /* Frameworks */ = {
+		4D7AEC9E9C4AC2B89C6243811295D88E /* Targets Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				C18BABFF9523A33465B5A91496FF0C3D /* iOS */,
+				5754DBFBE9ADC82EB29CD4CF6E85662E /* Pods-BtnProto */,
 			);
-			name = Frameworks;
+			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		2F467B9BC45C379BA768802B6DF4F08D /* Products */ = {
+		5754DBFBE9ADC82EB29CD4CF6E85662E /* Pods-BtnProto */ = {
 			isa = PBXGroup;
 			children = (
-				38A37B8EE08C024E64C54526A44570BB /* Pods_BtnProto.framework */,
-				E94B64C2BD13E14D90FC9CA3977F42AF /* SAConfettiView.bundle */,
-				4CFF2E4058F858816365EC642C6DD990 /* SAConfettiView.framework */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		42CD8526D6AA365A013E9792BAD2478F /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				61ED1076720B7CD617D085C729DAF7A6 /* SAConfettiView */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
-		4D3FE52508CA98715E5D2E2A72E4CCF5 /* Pods-BtnProto */ = {
-			isa = PBXGroup;
-			children = (
-				421CE7A46461C796F11C36E056D59007 /* Pods-BtnProto.modulemap */,
-				EE93EBDEA2AFA0EEB13E9A77AEA50DC0 /* Pods-BtnProto-acknowledgements.markdown */,
-				8E1675774EB8999C3AEA83C000D741C9 /* Pods-BtnProto-acknowledgements.plist */,
-				05943464DBACFCAC36C49F1D8904D7DF /* Pods-BtnProto-dummy.m */,
-				D4F5F7AEDAEE6E6B0A5A09251424E4E7 /* Pods-BtnProto-frameworks.sh */,
-				04CE18417765BE6BD9FC08611E659780 /* Pods-BtnProto-Info.plist */,
-				8C807C2AC630C7AEAC459E384FD77AF4 /* Pods-BtnProto-umbrella.h */,
-				1BE8BC13699D8302F2892BFD90085798 /* Pods-BtnProto.debug.xcconfig */,
-				24880FA1D012FC93A5F8EA9BD5DAD9F8 /* Pods-BtnProto.release.xcconfig */,
+				3216203650FD3D8312EB0314A6F19B67 /* Pods-BtnProto.modulemap */,
+				E94BC45B8F64EA07CD55F11910F68A11 /* Pods-BtnProto-acknowledgements.markdown */,
+				4483809AEA9A6ED3EF4AF321A78DCE74 /* Pods-BtnProto-acknowledgements.plist */,
+				F9CB85F83A0563DCD04FCB32B0971177 /* Pods-BtnProto-dummy.m */,
+				36AEE13AF038CC76B1CC75D086D1E7A5 /* Pods-BtnProto-Info.plist */,
+				31B9846D513F48718F35CA5DE916A360 /* Pods-BtnProto-umbrella.h */,
+				069CB7D4CE3B3BB8825075F49AC0667A /* Pods-BtnProto.debug.xcconfig */,
+				C312204D0CD11B3C826B865136B94546 /* Pods-BtnProto.release.xcconfig */,
 			);
 			name = "Pods-BtnProto";
 			path = "Target Support Files/Pods-BtnProto";
 			sourceTree = "<group>";
 		};
-		61ED1076720B7CD617D085C729DAF7A6 /* SAConfettiView */ = {
+		CED888B78E2E5A34603A9AD0D1357D72 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3CA268E70AA58B9E6DA387F827F06CCC /* SAConfettiView.swift */,
-				C5A33C5263C0FCF5BE4E947717D41735 /* Resources */,
-				A9A3A6742E6C7E33B2DD7C4655F36C40 /* Support Files */,
+				38A37B8EE08C024E64C54526A44570BB /* Pods-BtnProto */,
 			);
-			name = SAConfettiView;
-			path = SAConfettiView;
-			sourceTree = "<group>";
-		};
-		A9A3A6742E6C7E33B2DD7C4655F36C40 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				EE1C068C00F69373A5034C08B4EAEF76 /* ResourceBundle-SAConfettiView-SAConfettiView-Info.plist */,
-				C966EDB8786158DD474BEF2496B388D7 /* SAConfettiView.modulemap */,
-				D3EF95357E3247EBC16D121F5F0559A8 /* SAConfettiView.xcconfig */,
-				41B07742AE94E20D9835EC141E3B8525 /* SAConfettiView-dummy.m */,
-				22E351CD76CB8B0B2C1BD692050382FB /* SAConfettiView-Info.plist */,
-				72122B5D3BE0CA7B73E5DDDEF10A8C4C /* SAConfettiView-prefix.pch */,
-				8913CD23D5A9318E425A555DDF0A5A22 /* SAConfettiView-umbrella.h */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/SAConfettiView";
-			sourceTree = "<group>";
-		};
-		C18BABFF9523A33465B5A91496FF0C3D /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				950B64BEB39CC506B65115EE95302D64 /* Foundation.framework */,
-				CBCD5169B524477639A9A41855A47F99 /* QuartzCore.framework */,
-				49F545AB76C9016ECAD7D83A1129E704 /* UIKit.framework */,
-			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
-		C5A33C5263C0FCF5BE4E947717D41735 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				A4FFB666CFDD14A130B46ECDAB6D1F87 /* confetti.png */,
-				82AFA6E6A4F900730D7423EB8E7F0524 /* diamond.png */,
-				E5CB0F34F1DDE6BE2466083402CEC44F /* star.png */,
-				224A631C8EF49585C97532315B8693DD /* triangle.png */,
-			);
-			name = Resources;
+			name = Products;
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				03C5C200A0787E300053CFA8F53CA094 /* Frameworks */,
-				42CD8526D6AA365A013E9792BAD2478F /* Pods */,
-				2F467B9BC45C379BA768802B6DF4F08D /* Products */,
-				EED2FFE73BE3E14CD94B82F76173A263 /* Targets Support Files */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				CED888B78E2E5A34603A9AD0D1357D72 /* Products */,
+				4D7AEC9E9C4AC2B89C6243811295D88E /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
-		EED2FFE73BE3E14CD94B82F76173A263 /* Targets Support Files */ = {
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				4D3FE52508CA98715E5D2E2A72E4CCF5 /* Pods-BtnProto */,
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
 			);
-			name = "Targets Support Files";
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		162D5678687615C93508D72BD6C7D6E6 /* Headers */ = {
+		53E65734B5F5415525809CAB53A7E042 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7190DFF8F620C919808661A32B51C9A5 /* Pods-BtnProto-umbrella.h in Headers */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		84328E4206F90166765340C02ED6C0FD /* Headers */ = {
-			isa = PBXHeadersBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				F8617B911AE350986CD115D328EBD69C /* SAConfettiView-umbrella.h in Headers */,
+				139C509B6D71D0DCF46DCEB653B2A71A /* Pods-BtnProto-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		1E488B4A8341D4A1374B44B7D0191BC4 /* SAConfettiView-SAConfettiView */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = D08FC3EABC923CF523A32E299C1BB8DD /* Build configuration list for PBXNativeTarget "SAConfettiView-SAConfettiView" */;
-			buildPhases = (
-				18DC88AB1CF41A97684AE8302F5A2A4D /* Sources */,
-				49DD411DC1625B344663D43A81C15D17 /* Frameworks */,
-				70E3261F6EE119A0497B87A04AE65779 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "SAConfettiView-SAConfettiView";
-			productName = "SAConfettiView-SAConfettiView";
-			productReference = E94B64C2BD13E14D90FC9CA3977F42AF /* SAConfettiView.bundle */;
-			productType = "com.apple.product-type.bundle";
-		};
 		990FB270208D2D7C554EAA7448A5E4BA /* Pods-BtnProto */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C238BA669787F5A198CC7E1F69310989 /* Build configuration list for PBXNativeTarget "Pods-BtnProto" */;
+			buildConfigurationList = D4B3416E8FC69D149F99F8AC3806B241 /* Build configuration list for PBXNativeTarget "Pods-BtnProto" */;
 			buildPhases = (
-				162D5678687615C93508D72BD6C7D6E6 /* Headers */,
-				A25D83790383E92259DA79740684DA28 /* Sources */,
-				9E7031E22B733DCB53F8ADABA7AF907A /* Frameworks */,
-				F08E04950E21411084A660F3F9B25E0B /* Resources */,
+				53E65734B5F5415525809CAB53A7E042 /* Headers */,
+				801E9B98BE9CB76EE85D39DF068E972E /* Sources */,
+				AA8F10A2C914B09FA1F0F649A8B76B94 /* Frameworks */,
+				0A9226CE29124107AAC608A7C9383478 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				4B21E7FA7FDAC0D95A3FE79BA838F2A9 /* PBXTargetDependency */,
 			);
 			name = "Pods-BtnProto";
-			productName = "Pods-BtnProto";
-			productReference = 38A37B8EE08C024E64C54526A44570BB /* Pods_BtnProto.framework */;
-			productType = "com.apple.product-type.framework";
-		};
-		DEF5EC9A82178D0D695682390F2DE2F1 /* SAConfettiView */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 2A7FD801DDF40A55A66A41D9997C32CE /* Build configuration list for PBXNativeTarget "SAConfettiView" */;
-			buildPhases = (
-				84328E4206F90166765340C02ED6C0FD /* Headers */,
-				EC8D63BDE57DCA5749BBD6E504B86E87 /* Sources */,
-				44C960AE1FF7DAAA0835732B58EE448D /* Frameworks */,
-				B6B51ED5B8E11F603E2E5554677E4BF1 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				55B1272A325D7E31B9254744A630CAB7 /* PBXTargetDependency */,
-			);
-			name = SAConfettiView;
-			productName = SAConfettiView;
-			productReference = 4CFF2E4058F858816365EC642C6DD990 /* SAConfettiView.framework */;
+			productName = Pods_BtnProto;
+			productReference = 38A37B8EE08C024E64C54526A44570BB /* Pods-BtnProto */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -292,49 +134,31 @@
 		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1100;
-				LastUpgradeCheck = 1100;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
 			};
 			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
 			compatibilityVersion = "Xcode 10.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				Base,
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			productRefGroup = 2F467B9BC45C379BA768802B6DF4F08D /* Products */;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CED888B78E2E5A34603A9AD0D1357D72 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				990FB270208D2D7C554EAA7448A5E4BA /* Pods-BtnProto */,
-				DEF5EC9A82178D0D695682390F2DE2F1 /* SAConfettiView */,
-				1E488B4A8341D4A1374B44B7D0191BC4 /* SAConfettiView-SAConfettiView */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		70E3261F6EE119A0497B87A04AE65779 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				DF3348D74A7EC3F9236DFE576AE8CF92 /* confetti.png in Resources */,
-				65FE344CF109E88FA712681AAEEB7C75 /* diamond.png in Resources */,
-				8BFB79A61072A8FCCA1207D3282F2606 /* star.png in Resources */,
-				EAEDC21885FBB482FC6217CF5DFB25B3 /* triangle.png in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		B6B51ED5B8E11F603E2E5554677E4BF1 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				E55265C877D73F6B1D022794340DC9D6 /* SAConfettiView.bundle in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		F08E04950E21411084A660F3F9B25E0B /* Resources */ = {
+		0A9226CE29124107AAC608A7C9383478 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -344,87 +168,22 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		18DC88AB1CF41A97684AE8302F5A2A4D /* Sources */ = {
+		801E9B98BE9CB76EE85D39DF068E972E /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		A25D83790383E92259DA79740684DA28 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				ABB63E59A2979ED4F2B2497816622372 /* Pods-BtnProto-dummy.m in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EC8D63BDE57DCA5749BBD6E504B86E87 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				2B09B44A046D5700C1BCBF4E4F237DFD /* SAConfettiView-dummy.m in Sources */,
-				BC82831E158BED1EAD6B2A5A322754C3 /* SAConfettiView.swift in Sources */,
+				5BA76067EF967575EDBFF85994E36065 /* Pods-BtnProto-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin PBXTargetDependency section */
-		4B21E7FA7FDAC0D95A3FE79BA838F2A9 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = SAConfettiView;
-			target = DEF5EC9A82178D0D695682390F2DE2F1 /* SAConfettiView */;
-			targetProxy = 8CAB98346984204FAB774D0606820155 /* PBXContainerItemProxy */;
-		};
-		55B1272A325D7E31B9254744A630CAB7 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "SAConfettiView-SAConfettiView";
-			target = 1E488B4A8341D4A1374B44B7D0191BC4 /* SAConfettiView-SAConfettiView */;
-			targetProxy = A27AD697FC1C902B9C90216BDB407C9F /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
 /* Begin XCBuildConfiguration section */
-		3284047C7260E2CC576A7CC733ADDC78 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D3EF95357E3247EBC16D121F5F0559A8 /* SAConfettiView.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/SAConfettiView/SAConfettiView-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/SAConfettiView/SAConfettiView-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/SAConfettiView/SAConfettiView.modulemap";
-				PRODUCT_MODULE_NAME = SAConfettiView;
-				PRODUCT_NAME = SAConfettiView;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		32C2FB3BD9A2402E2347CE50F405010A /* Release */ = {
+		0082FC00BCCBFCAA63AA5C98EA587C17 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -447,119 +206,7 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"POD_CONFIGURATION_RELEASE=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_VERSION = 5.0;
-				SYMROOT = "${SRCROOT}/../build";
-			};
-			name = Release;
-		};
-		4748C573EBB4687B08CD49362524BAB7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D3EF95357E3247EBC16D121F5F0559A8 /* SAConfettiView.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/SAConfettiView/SAConfettiView-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/SAConfettiView/SAConfettiView-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/SAConfettiView/SAConfettiView.modulemap";
-				PRODUCT_MODULE_NAME = SAConfettiView;
-				PRODUCT_NAME = SAConfettiView;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		584F8D8BDC120B432E37A0B979EF55F7 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D3EF95357E3247EBC16D121F5F0559A8 /* SAConfettiView.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/SAConfettiView";
-				IBSC_MODULE = SAConfettiView;
-				INFOPLIST_FILE = "Target Support Files/SAConfettiView/ResourceBundle-SAConfettiView-SAConfettiView-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
-				PRODUCT_NAME = SAConfettiView;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Debug;
-		};
-		65E8432CA1AC1817F746BE6B5C4F067E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
@@ -598,30 +245,12 @@
 			};
 			name = Debug;
 		};
-		8958D940CD611842C0F3BF62BC078BBB /* Release */ = {
+		59C48B44C77B9189BA44F5B7CD9659B4 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D3EF95357E3247EBC16D121F5F0559A8 /* SAConfettiView.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/SAConfettiView";
-				IBSC_MODULE = SAConfettiView;
-				INFOPLIST_FILE = "Target Support Files/SAConfettiView/ResourceBundle-SAConfettiView-SAConfettiView-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
-				PRODUCT_NAME = SAConfettiView;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Release;
-		};
-		CED3740131A497B7EEF07795F777452C /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 24880FA1D012FC93A5F8EA9BD5DAD9F8 /* Pods-BtnProto.release.xcconfig */;
+			baseConfigurationReference = C312204D0CD11B3C826B865136B94546 /* Pods-BtnProto.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
@@ -630,6 +259,8 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-BtnProto/Pods-BtnProto-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
@@ -654,13 +285,12 @@
 			};
 			name = Release;
 		};
-		E788B68100FC9A00308AF9F641247089 /* Debug */ = {
+		646ED6B7FDC923B3CB4CCD901043E9F5 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1BE8BC13699D8302F2892BFD90085798 /* Pods-BtnProto.debug.xcconfig */;
+			baseConfigurationReference = 069CB7D4CE3B3BB8825075F49AC0667A /* Pods-BtnProto.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
@@ -669,6 +299,8 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-BtnProto/Pods-BtnProto-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
@@ -692,41 +324,85 @@
 			};
 			name = Debug;
 		};
+		E5B12AB88A4F6C443C963D290ECB2428 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2A7FD801DDF40A55A66A41D9997C32CE /* Build configuration list for PBXNativeTarget "SAConfettiView" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				3284047C7260E2CC576A7CC733ADDC78 /* Debug */,
-				4748C573EBB4687B08CD49362524BAB7 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				65E8432CA1AC1817F746BE6B5C4F067E /* Debug */,
-				32C2FB3BD9A2402E2347CE50F405010A /* Release */,
+				0082FC00BCCBFCAA63AA5C98EA587C17 /* Debug */,
+				E5B12AB88A4F6C443C963D290ECB2428 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C238BA669787F5A198CC7E1F69310989 /* Build configuration list for PBXNativeTarget "Pods-BtnProto" */ = {
+		D4B3416E8FC69D149F99F8AC3806B241 /* Build configuration list for PBXNativeTarget "Pods-BtnProto" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E788B68100FC9A00308AF9F641247089 /* Debug */,
-				CED3740131A497B7EEF07795F777452C /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		D08FC3EABC923CF523A32E299C1BB8DD /* Build configuration list for PBXNativeTarget "SAConfettiView-SAConfettiView" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				584F8D8BDC120B432E37A0B979EF55F7 /* Debug */,
-				8958D940CD611842C0F3BF62BC078BBB /* Release */,
+				646ED6B7FDC923B3CB4CCD901043E9F5 /* Debug */,
+				59C48B44C77B9189BA44F5B7CD9659B4 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
