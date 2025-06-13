@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 51;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -35,6 +35,16 @@
 		E97B6398062EF845E008F832 /* Pods_BtnProto.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 63410FFEEBFDFDA292401CE2 /* Pods_BtnProto.framework */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		973DA16A2DFB10E500542885 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 970B256123A011A90058C8B0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 970B256823A011A90058C8B0;
+			remoteInfo = BtnProto;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		63410FFEEBFDFDA292401CE2 /* Pods_BtnProto.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BtnProto.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		7E417C9DBDBC0D8925D014ED /* Pods-BtnProto.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BtnProto.release.xcconfig"; path = "Target Support Files/Pods-BtnProto/Pods-BtnProto.release.xcconfig"; sourceTree = "<group>"; };
@@ -56,6 +66,7 @@
 		970B258623A01C8B0058C8B0 /* StdBtn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StdBtn.swift; sourceTree = "<group>"; };
 		9733E0CF23CDBCE800B51E6B /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
 		9733E0D323CDBF1B00B51E6B /* blueScorpion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = blueScorpion.mp3; sourceTree = "<group>"; };
+		973DA1662DFB10E500542885 /* ButtnsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ButtnsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		975347A423C4539C0070F583 /* GameData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameData.swift; sourceTree = "<group>"; };
 		975347A623C456E60070F583 /* BackgroundFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundFactory.swift; sourceTree = "<group>"; };
 		975347A823C458970070F583 /* SKTextureExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SKTextureExtension.swift; sourceTree = "<group>"; };
@@ -68,12 +79,23 @@
 		A8751407ED585D1A30FA0884 /* Pods-BtnProto.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BtnProto.debug.xcconfig"; path = "Target Support Files/Pods-BtnProto/Pods-BtnProto.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		973DA1672DFB10E500542885 /* ButtnsTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = ButtnsTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		970B256623A011A90058C8B0 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				E97B6398062EF845E008F832 /* Pods_BtnProto.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		973DA1632DFB10E500542885 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -93,6 +115,7 @@
 			isa = PBXGroup;
 			children = (
 				970B256B23A011A90058C8B0 /* BtnProto */,
+				973DA1672DFB10E500542885 /* ButtnsTests */,
 				970B256A23A011A90058C8B0 /* Products */,
 				52EEC10B8725FBF63E13F3B8 /* Pods */,
 				AFE3A1421B2F2412F9BFED2B /* Frameworks */,
@@ -103,6 +126,7 @@
 			isa = PBXGroup;
 			children = (
 				970B256923A011A90058C8B0 /* BtnProto.app */,
+				973DA1662DFB10E500542885 /* ButtnsTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -185,18 +209,45 @@
 			productReference = 970B256923A011A90058C8B0 /* BtnProto.app */;
 			productType = "com.apple.product-type.application";
 		};
+		973DA1652DFB10E500542885 /* ButtnsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 973DA16E2DFB10E500542885 /* Build configuration list for PBXNativeTarget "ButtnsTests" */;
+			buildPhases = (
+				973DA1622DFB10E500542885 /* Sources */,
+				973DA1632DFB10E500542885 /* Frameworks */,
+				973DA1642DFB10E500542885 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				973DA16B2DFB10E500542885 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				973DA1672DFB10E500542885 /* ButtnsTests */,
+			);
+			name = ButtnsTests;
+			packageProductDependencies = (
+			);
+			productName = ButtnsTests;
+			productReference = 973DA1662DFB10E500542885 /* ButtnsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
 		970B256123A011A90058C8B0 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1120;
+				LastSwiftUpdateCheck = 1640;
 				LastUpgradeCheck = 1120;
 				ORGANIZATIONNAME = "Tim Isaev";
 				TargetAttributes = {
 					970B256823A011A90058C8B0 = {
 						CreatedOnToolsVersion = 11.2.1;
+					};
+					973DA1652DFB10E500542885 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 970B256823A011A90058C8B0;
 					};
 				};
 			};
@@ -214,6 +265,7 @@
 			projectRoot = "";
 			targets = (
 				970B256823A011A90058C8B0 /* BtnProto */,
+				973DA1652DFB10E500542885 /* ButtnsTests */,
 			);
 		};
 /* End PBXProject section */
@@ -228,6 +280,13 @@
 				970B257A23A011AA0058C8B0 /* Assets.xcassets in Resources */,
 				970B257D23A011AA0058C8B0 /* LaunchScreen.storyboard in Resources */,
 				9733E0D423CDBF1B00B51E6B /* blueScorpion.mp3 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		973DA1642DFB10E500542885 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -286,7 +345,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		973DA1622DFB10E500542885 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		973DA16B2DFB10E500542885 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 970B256823A011A90058C8B0 /* BtnProto */;
+			targetProxy = 973DA16A2DFB10E500542885 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		970B257623A011A90058C8B0 /* Main.storyboard */ = {
@@ -430,7 +504,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = F5PC84GW85;
 				INFOPLIST_FILE = BtnProto/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -450,7 +524,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = F5PC84GW85;
 				INFOPLIST_FILE = BtnProto/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -459,6 +533,57 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		973DA16C2DFB10E500542885 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F5PC84GW85;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cleverClosure.ButtnsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BtnProto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BtnProto";
+			};
+			name = Debug;
+		};
+		973DA16D2DFB10E500542885 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F5PC84GW85;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cleverClosure.ButtnsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BtnProto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BtnProto";
 			};
 			name = Release;
 		};
@@ -479,6 +604,15 @@
 			buildConfigurations = (
 				970B258223A011AA0058C8B0 /* Debug */,
 				970B258323A011AA0058C8B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		973DA16E2DFB10E500542885 /* Build configuration list for PBXNativeTarget "ButtnsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				973DA16C2DFB10E500542885 /* Debug */,
+				973DA16D2DFB10E500542885 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -4,7 +4,10 @@
       "Bash(find:*)",
       "Bash(grep:*)",
       "Bash(xcodebuild:*)",
-      "Bash(env)"
+      "Bash(env)",
+      "Bash(mv:*)",
+      "Bash(swift test:*)",
+      "Bash(true)"
     ],
     "deny": []
   }

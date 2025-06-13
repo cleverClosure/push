@@ -8,7 +8,7 @@
 
 import SpriteKit
 
-protocol GridDelegate: class {
+protocol GridDelegate: AnyObject {
     func gridBtnDidPress(_ grid: Grid, btn: Btn, pos: GridPos)
 }
 

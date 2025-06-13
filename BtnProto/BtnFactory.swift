@@ -38,6 +38,7 @@ class BtnFactory {
             btn = createSimpleBtn(pos: pos, levelPos: levelPos, isPressed: isPressed, delay: delay)
         case .empty:
             btn = EmptyBtn()
+            btn.pos = levelPos
         case .locked:
             btn = createLockedBtn(pos: pos, levelPos: levelPos, isPressed: isPressed, delay: delay)
         case .independent:

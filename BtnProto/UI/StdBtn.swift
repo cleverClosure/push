@@ -306,6 +306,10 @@ class OverlayBtn: StdBtn {
 
 class LockedBtn: OverlayBtn {
     
+    override var type: BtnType {
+        return .locked
+    }
+    
     override var overlay: SKSpriteNode {
         let overlay = SKSpriteNode(imageNamed: "lighterStripes")
         overlay.position = CGPoint(x: innerSquare.frame.midX, y: innerSquare.frame.midY)
@@ -334,6 +338,10 @@ class LockedBtn: OverlayBtn {
 
 
 class IndependentBtn: StdBtn {
+    override var type: BtnType {
+        return .independent
+    }
+    
     override var color: ButtonColor {
         return .beige
     }
