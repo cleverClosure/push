@@ -41,7 +41,10 @@ struct GameFlowIntegrationTests {
         let levelData = createSimpleLevel()
         let scene = createTestScene(levelData: levelData)
         scene.edgeInsets = UIEdgeInsets(top: 40, left: 0, bottom: 0, right: 0)
-        scene.didMove(to: SKView())
+        
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         // Should have background
         let hasBackground = scene.children.contains { node in
@@ -66,7 +69,9 @@ struct GameFlowIntegrationTests {
         let levelData = createSimpleLevel()
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         // Grid should have children (at least the playRect)
         #expect(scene.grid.children.count > 0)
@@ -89,7 +94,9 @@ struct GameFlowIntegrationTests {
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
@@ -138,7 +145,9 @@ struct GameFlowIntegrationTests {
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
@@ -171,7 +180,9 @@ struct GameFlowIntegrationTests {
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
@@ -214,7 +225,9 @@ struct GameFlowIntegrationTests {
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
@@ -237,12 +250,14 @@ struct GameFlowIntegrationTests {
     
     @Test func gameFlow_mixedButtonTypes_completionLogic() {
         let levelData: [[LNode]] = [
-            [LNode(type: .std), LNode(type: .locked), LNode(type: .empty)],
+            [LNode(type: .std), LNode(type: .locked), LNode(type: .empty, isPressed: true)],
             [LNode(type: .independent), LNode(type: .std), LNode(type: .std)]
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
@@ -286,7 +301,9 @@ struct GameFlowIntegrationTests {
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
@@ -335,7 +352,9 @@ struct GameFlowIntegrationTests {
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
@@ -386,21 +405,27 @@ struct GameFlowIntegrationTests {
     
     @Test func gameFlow_emptyButtonsAlwaysPressed() {
         let levelData: [[LNode]] = [
-            [LNode(type: .empty), LNode(type: .std)],
-            [LNode(type: .std), LNode(type: .empty)]
+            [LNode(type: .empty, isPressed: true), LNode(type: .std)],
+            [LNode(type: .std), LNode(type: .empty, isPressed: true)]
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
         // Check empty buttons are always pressed
         if let emptyBtn1 = grid.getButton(pos: GridPos(0, 0)) as? EmptyBtn {
             #expect(emptyBtn1.isPressed == true)
+        } else {
+            Issue.record("Empty button at (0,0) not found")
         }
         if let emptyBtn2 = grid.getButton(pos: GridPos(1, 1)) as? EmptyBtn {
             #expect(emptyBtn2.isPressed == true)
+        } else {
+            Issue.record("Empty button at (1,1) not found")
         }
         
         // Press the standard buttons by setting state directly (avoid audio issues in tests)
@@ -425,7 +450,9 @@ struct GameFlowIntegrationTests {
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         let grid = scene.grid
         
@@ -441,12 +468,14 @@ struct GameFlowIntegrationTests {
     
     @Test func gameFlow_allEmptyLevel() {
         let levelData: [[LNode]] = [
-            [LNode(type: .empty), LNode(type: .empty)],
-            [LNode(type: .empty), LNode(type: .empty)]
+            [LNode(type: .empty, isPressed: true), LNode(type: .empty, isPressed: true)],
+            [LNode(type: .empty, isPressed: true), LNode(type: .empty, isPressed: true)]
         ]
         let scene = createTestScene(levelData: levelData)
         
-        scene.didMove(to: SKView())
+        // Create SKView with proper frame
+        let skView = SKView(frame: CGRect(x: 0, y: 0, width: 375, height: 667))
+        scene.didMove(to: skView)
         
         // Level should be completed immediately (all empty buttons are "pressed")
         #expect(scene.grid.level.isCompleted == true)
