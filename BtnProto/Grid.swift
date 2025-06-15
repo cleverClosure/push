@@ -95,12 +95,33 @@ class Grid: SKNode {
 
 extension Grid: BehaviorDelegate {
     func toggleState(pos: [GridPos]) {
-        var delay: Double = 0.05
+        toggleState(pos: pos, initialDelay: 0.05)
+    }
+    
+    func toggleState(pos: [GridPos], initialDelay: Double) {
+        var delay: Double = initialDelay
         pos.forEach {
             if let btn = getButton(pos: $0) {
-                btn.attemptToggle(delay: delay)
-                delay += 0.06
-                updateLevelData(pos: $0, isPressed: btn.isPressed)
+                let targetPos = $0
+                let currentDelay = delay
+                
+                if currentDelay > 0 {
+                    // Async toggle with delay
+                    btn.attemptToggle(delay: currentDelay)
+                    DispatchQueue.main.asyncAfter(deadline: .now() + currentDelay) {
+                        self.updateLevelData(pos: targetPos, isPressed: btn.isPressed)
+                    }
+                } else {
+                    // Synchronous toggle for testing
+                    btn.attemptToggle(delay: 0)
+                    // After synchronous toggle, button state is immediately updated
+                    updateLevelData(pos: targetPos, isPressed: btn.isPressed)
+                }
+                
+                // Only increment delay if initial delay was > 0
+                if initialDelay > 0 {
+                    delay += 0.06
+                }
             }
         }
     }

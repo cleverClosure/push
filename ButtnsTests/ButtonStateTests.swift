@@ -31,7 +31,11 @@ struct ButtonStateTests {
     // MARK: - EmptyBtn Tests
     
     @Test func emptyBtn_initialization() {
-        let button = EmptyBtn()
+        let button = BtnFactory.createBtn(
+            type: .empty,
+            pos: CGPoint.zero,
+            levelPos: GridPos(0, 0)
+        )
         
         #expect(button.pos.row == 0)
         #expect(button.pos.col == 0)
@@ -40,7 +44,11 @@ struct ButtonStateTests {
     }
     
     @Test func emptyBtn_attemptToggle_doesNothing() {
-        let button = EmptyBtn()
+        let button = BtnFactory.createBtn(
+            type: .empty,
+            pos: CGPoint.zero,
+            levelPos: GridPos(0, 0)
+        )
         let initialState = button.isPressed
         
         button.attemptToggle(delay: 0)
@@ -56,7 +64,7 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(2, 3),
             isPressed: false
-        ) as! StdBtn
+        )
         
         #expect(button.pos.row == 2)
         #expect(button.pos.col == 3)
@@ -70,7 +78,7 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: true
-        ) as! StdBtn
+        )
         
         #expect(button.isPressed == true)
     }
@@ -81,7 +89,7 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! StdBtn
+        )
         
         #expect(button.isPressed == false)
         
@@ -98,9 +106,9 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! StdBtn
+        )
         
-        button.press()
+        button.isPressed = true
         
         #expect(button.isPressed == true)
     }
@@ -111,9 +119,9 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: true
-        ) as! StdBtn
+        )
         
-        button.unPress()
+        button.isPressed = false
         
         #expect(button.isPressed == false)
     }
@@ -124,7 +132,7 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! StdBtn
+        )
         
         // Toggle multiple times
         for i in 1...10 {
@@ -145,7 +153,7 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(1, 1),
             isPressed: false
-        ) as! LockedBtn
+        )
         
         #expect(button.pos.row == 1)
         #expect(button.pos.col == 1)
@@ -159,7 +167,7 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! LockedBtn
+        )
         
         // Can be toggled programmatically
         button.attemptToggle(delay: 0)
@@ -175,13 +183,11 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! LockedBtn
+        ) as! ButtonNode
         
-        // LockedBtn should have bgPart which contains a crop node with overlay
-        #expect(button.bgPart != nil)
-        
-        // Check if bgPart has a crop node (which contains the overlay)
-        let hasCropNode = button.bgPart.children.contains { node in
+        // ButtonNode with locked type should have a crop node with overlay
+        // Check if any children contain a crop node
+        let hasCropNode = button.children.flatMap { $0.children }.contains { node in
             node is SKCropNode
         }
         #expect(hasCropNode == true)
@@ -195,7 +201,7 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(2, 2),
             isPressed: false
-        ) as! IndependentBtn
+        )
         
         #expect(button.pos.row == 2)
         #expect(button.pos.col == 2)
@@ -209,7 +215,7 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! IndependentBtn
+        )
         
         // Cannot be toggled by other buttons
         button.attemptToggle(delay: 0)
@@ -229,13 +235,13 @@ struct ButtonStateTests {
             pos: CGPoint(x: 0, y: 0),
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! IndependentBtn
+        )
         
-        // Can use press/unpress methods directly
-        button.press()
+        // Can set isPressed directly
+        button.isPressed = true
         #expect(button.isPressed == true)
         
-        button.unPress()
+        button.isPressed = false
         #expect(button.isPressed == false)
     }
     
@@ -273,7 +279,7 @@ struct ButtonStateTests {
             pos: CGPoint.zero,
             levelPos: GridPos(0, 0)
         )
-        #expect(stdBtn is StdBtn)
+        #expect(stdBtn is ButtonNode)
         #expect(stdBtn.type == .std)
         
         let lockedBtn = BtnFactory.createBtn(
@@ -281,7 +287,7 @@ struct ButtonStateTests {
             pos: CGPoint.zero,
             levelPos: GridPos(0, 0)
         )
-        #expect(lockedBtn is LockedBtn)
+        #expect(lockedBtn is ButtonNode)
         #expect(lockedBtn.type == .locked)
         
         let independentBtn = BtnFactory.createBtn(
@@ -289,7 +295,7 @@ struct ButtonStateTests {
             pos: CGPoint.zero,
             levelPos: GridPos(0, 0)
         )
-        #expect(independentBtn is IndependentBtn)
+        #expect(independentBtn is ButtonNode)
         #expect(independentBtn.type == .independent)
         
         let emptyBtn = BtnFactory.createBtn(
@@ -297,7 +303,7 @@ struct ButtonStateTests {
             pos: CGPoint.zero,
             levelPos: GridPos(0, 0)
         )
-        #expect(emptyBtn is EmptyBtn)
+        #expect(emptyBtn is ButtonNode)
         #expect(emptyBtn.type == .empty)
     }
     
@@ -322,21 +328,21 @@ struct ButtonStateTests {
             pos: CGPoint.zero,
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! StdBtn
+        )
         
         let lockedBtn = BtnFactory.createBtn(
             type: .locked,
             pos: CGPoint.zero,
             levelPos: GridPos(0, 1),
             isPressed: false
-        ) as! LockedBtn
+        )
         
         let independentBtn = BtnFactory.createBtn(
             type: .independent,
             pos: CGPoint.zero,
             levelPos: GridPos(0, 2),
             isPressed: false
-        ) as! IndependentBtn
+        )
         
         // Toggle all via attemptToggle
         stdBtn.attemptToggle(delay: 0)
@@ -357,19 +363,19 @@ struct ButtonStateTests {
             pos: CGPoint.zero,
             levelPos: GridPos(0, 0),
             isPressed: false
-        ) as! StdBtn
+        )
         
         // Series of operations
-        button.press()
+        button.isPressed = true
         #expect(button.isPressed == true)
         
-        button.press()  // Press again while pressed
+        button.isPressed = true  // Set again while pressed
         #expect(button.isPressed == true)  // Should remain pressed
         
-        button.unPress()
+        button.isPressed = false
         #expect(button.isPressed == false)
         
-        button.unPress()  // Unpress again while unpressed
+        button.isPressed = false  // Set again while unpressed
         #expect(button.isPressed == false)  // Should remain unpressed
         
         button.attemptToggle(delay: 0)

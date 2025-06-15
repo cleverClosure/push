@@ -10,41 +10,48 @@ import UIKit
 
 
 class BtnFactory {
-    static private func createSimpleBtn(pos: CGPoint, levelPos: GridPos, isPressed: Bool = false, delay: Double = 0) -> StdBtn {
-        let btn = StdBtn(rect: CGRect(x: pos.x, y: pos.y, width: Constant.Dimension.btnSize, height: Constant.Dimension.btnSize), cornerRadius: 12)
-        btn.isPressed = isPressed
-        btn.setup(levelPos: levelPos, delay: delay)
-        return btn
-    }
     
-    static private func createIndependentBtn(pos: CGPoint, levelPos: GridPos, isPressed: Bool = false, delay: Double = 0) -> StdBtn {
-        let btn = IndependentBtn(rect: CGRect(x: pos.x, y: pos.y, width: Constant.Dimension.btnSize, height: Constant.Dimension.btnSize), cornerRadius: 12)
-        btn.isPressed = isPressed
-        btn.setup(levelPos: levelPos, delay: delay)
-        return btn
-    }
-    
-    static private func createLockedBtn(pos: CGPoint, levelPos: GridPos, isPressed: Bool = false, delay: Double = 0) -> StdBtn {
-        let btn = LockedBtn(rect: CGRect(x: pos.x, y: pos.y, width: Constant.Dimension.btnSize, height: Constant.Dimension.btnSize), cornerRadius: 12)
-        btn.isPressed = isPressed
-        btn.setup(levelPos: levelPos, delay: delay)
-        return btn
-    }
-    
-    static func createBtn(type: BtnType, pos: CGPoint, levelPos: GridPos, isPressed: Bool = false, delay: Double = 0) -> Btn {
-        var btn: Btn
+    static func createBtn(type: BtnType, pos: CGPoint, levelPos: GridPos, isPressed: Bool? = nil, delay: Double = 0) -> Btn {
+        let size = CGSize(width: Constant.Dimension.btnSize, height: Constant.Dimension.btnSize)
+        
+        let style: ButtonStyle
+        let behavior: ButtonBehavior
+        let effects: ButtonEffects
+        
         switch type {
         case .std:
-            btn = createSimpleBtn(pos: pos, levelPos: levelPos, isPressed: isPressed, delay: delay)
-        case .empty:
-            btn = EmptyBtn()
-            btn.pos = levelPos
+            style = .standard
+            behavior = StandardButtonBehavior()
+            effects = DefaultButtonEffects()
         case .locked:
-            btn = createLockedBtn(pos: pos, levelPos: levelPos, isPressed: isPressed, delay: delay)
+            style = .locked
+            behavior = LockedButtonBehavior()
+            effects = DefaultButtonEffects()
         case .independent:
-            btn = createIndependentBtn(pos: pos, levelPos: levelPos, isPressed: isPressed, delay: delay)
+            style = .independent
+            behavior = IndependentButtonBehavior()
+            effects = DefaultButtonEffects()
+        case .empty:
+            style = .empty
+            behavior = EmptyButtonBehavior()
+            effects = SilentButtonEffects()
         }
-        btn.name = "btn"
+        
+        let btn = ButtonNode(
+            type: type,
+            style: style,
+            size: size,
+            pos: levelPos,
+            behavior: behavior,
+            effects: effects
+        )
+        
+        btn.position = pos
+        
+        // Determine final pressed state: empty buttons default to true, others default to false
+        let finalIsPressed = isPressed ?? (type == .empty ? true : false)
+        btn.setInitialState(isPressed: finalIsPressed, delay: delay)
+        
         return btn
     }
 }

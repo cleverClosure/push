@@ -78,12 +78,16 @@ class LayoutPrinter {
         var currentDelay: Double = 0
         for (rowIdx, row) in buttons.enumerated() {
             for (itemIdx, btn) in row.enumerated() {
-                if let button = btn as? BasicBtn {
+                if btn.type != .empty {
                     currentDelay += 0.05
-                    if level.data[rowIdx][itemIdx].isPressed {
-                        button.press(delay: currentDelay)
+                    let shouldBePressed = level.data[rowIdx][itemIdx].isPressed
+                    
+                    // For ButtonNode, we can set isPressed directly
+                    if let buttonNode = btn as? ButtonNode {
+                        buttonNode.setInitialState(isPressed: shouldBePressed, delay: currentDelay)
                     } else {
-                        button.unPress(delay: currentDelay)
+                        // For any button that implements Btn protocol
+                        btn.isPressed = shouldBePressed
                     }
                 }
             }

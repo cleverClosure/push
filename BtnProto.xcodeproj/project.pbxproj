@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1417E53C12F72241897E51B5 /* ButtonEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 360BC4FB26BE704CC0DE0ABA /* ButtonEffects.swift */; };
+		52DFEC39F27F3C083A556983 /* ButtonBehavior.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC762D598C2AA9C324D8ECD5 /* ButtonBehavior.swift */; };
+		75C186041B2C76463797DCFE /* ButtonNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F78570E5E91D9AF39C75191C /* ButtonNode.swift */; };
+		95D16FC8DF565360BB9B5E92 /* ButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02610B4914054A90961C6EBE /* ButtonStyle.swift */; };
 		9701B0BB23A0350200CD8489 /* BtnFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9701B0BA23A0350200CD8489 /* BtnFactory.swift */; };
 		9701B0BD23A0D9A900CD8489 /* Level.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9701B0BC23A0D9A900CD8489 /* Level.swift */; };
 		9701B0BF23A0DCC900CD8489 /* LayoutPrinter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9701B0BE23A0DCC900CD8489 /* LayoutPrinter.swift */; };
@@ -20,7 +24,6 @@
 		970B257A23A011AA0058C8B0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 970B257923A011AA0058C8B0 /* Assets.xcassets */; };
 		970B257D23A011AA0058C8B0 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 970B257B23A011AA0058C8B0 /* LaunchScreen.storyboard */; };
 		970B258523A016410058C8B0 /* extUIColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 970B258423A016410058C8B0 /* extUIColor.swift */; };
-		970B258723A01C8B0058C8B0 /* StdBtn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 970B258623A01C8B0058C8B0 /* StdBtn.swift */; };
 		9733E0D023CDBCE800B51E6B /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9733E0CF23CDBCE800B51E6B /* AudioPlayer.swift */; };
 		9733E0D423CDBF1B00B51E6B /* blueScorpion.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 9733E0D323CDBF1B00B51E6B /* blueScorpion.mp3 */; };
 		975347A523C4539C0070F583 /* GameData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 975347A423C4539C0070F583 /* GameData.swift */; };
@@ -32,6 +35,10 @@
 		976E5AAE23CF2F8600D3521F /* VibroManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976E5AAD23CF2F8600D3521F /* VibroManager.swift */; };
 		9773623023CE07FA00C54AF5 /* tap.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 9773622F23CE07FA00C54AF5 /* tap.mp3 */; };
 		97EF5E9F23A3CD6F0066F97D /* TimingFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97EF5E9E23A3CD6F0066F97D /* TimingFunctions.swift */; };
+		97F3E4172DFE7FE200195F09 /* GridPos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F3E4152DFE7FE200195F09 /* GridPos.swift */; };
+		97F3E41B2DFE7FED00195F09 /* tap.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 97F3E4192DFE7FED00195F09 /* tap.mp3 */; };
+		97F3E41C2DFE7FED00195F09 /* blueScorpion.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 97F3E4182DFE7FED00195F09 /* blueScorpion.mp3 */; };
+		97F3E41F2DFE800800195F09 /* BtnProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F3E41D2DFE800800195F09 /* BtnProtocol.swift */; };
 		E97B6398062EF845E008F832 /* Pods_BtnProto.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 63410FFEEBFDFDA292401CE2 /* Pods_BtnProto.framework */; };
 /* End PBXBuildFile section */
 
@@ -46,6 +53,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		02610B4914054A90961C6EBE /* ButtonStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonStyle.swift; sourceTree = "<group>"; };
+		360BC4FB26BE704CC0DE0ABA /* ButtonEffects.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonEffects.swift; sourceTree = "<group>"; };
 		63410FFEEBFDFDA292401CE2 /* Pods_BtnProto.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BtnProto.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		7E417C9DBDBC0D8925D014ED /* Pods-BtnProto.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BtnProto.release.xcconfig"; path = "Target Support Files/Pods-BtnProto/Pods-BtnProto.release.xcconfig"; sourceTree = "<group>"; };
 		9701B0BA23A0350200CD8489 /* BtnFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BtnFactory.swift; sourceTree = "<group>"; };
@@ -63,7 +72,6 @@
 		970B257C23A011AA0058C8B0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		970B257E23A011AA0058C8B0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		970B258423A016410058C8B0 /* extUIColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = extUIColor.swift; sourceTree = "<group>"; };
-		970B258623A01C8B0058C8B0 /* StdBtn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StdBtn.swift; sourceTree = "<group>"; };
 		9733E0CF23CDBCE800B51E6B /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
 		9733E0D323CDBF1B00B51E6B /* blueScorpion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = blueScorpion.mp3; sourceTree = "<group>"; };
 		973DA1662DFB10E500542885 /* ButtnsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ButtnsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -76,7 +84,13 @@
 		976E5AAD23CF2F8600D3521F /* VibroManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VibroManager.swift; sourceTree = "<group>"; };
 		9773622F23CE07FA00C54AF5 /* tap.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = tap.mp3; sourceTree = "<group>"; };
 		97EF5E9E23A3CD6F0066F97D /* TimingFunctions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimingFunctions.swift; sourceTree = "<group>"; };
+		97F3E4152DFE7FE200195F09 /* GridPos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridPos.swift; sourceTree = "<group>"; };
+		97F3E4182DFE7FED00195F09 /* blueScorpion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = blueScorpion.mp3; sourceTree = "<group>"; };
+		97F3E4192DFE7FED00195F09 /* tap.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = tap.mp3; sourceTree = "<group>"; };
+		97F3E41D2DFE800800195F09 /* BtnProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BtnProtocol.swift; sourceTree = "<group>"; };
 		A8751407ED585D1A30FA0884 /* Pods-BtnProto.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BtnProto.debug.xcconfig"; path = "Target Support Files/Pods-BtnProto/Pods-BtnProto.debug.xcconfig"; sourceTree = "<group>"; };
+		EC762D598C2AA9C324D8ECD5 /* ButtonBehavior.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonBehavior.swift; sourceTree = "<group>"; };
+		F78570E5E91D9AF39C75191C /* ButtonNode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonNode.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -144,8 +158,11 @@
 				9758F19D23C21F1B00F329E7 /* UI */,
 				97EF5E9E23A3CD6F0066F97D /* TimingFunctions.swift */,
 				976E5AAD23CF2F8600D3521F /* VibroManager.swift */,
+				97F3E4162DFE7FE200195F09 /* Models */,
 				9701B0BA23A0350200CD8489 /* BtnFactory.swift */,
+				97F3E41A2DFE7FED00195F09 /* music */,
 				9758F19F23C21F4E00F329E7 /* ButtonColor.swift */,
+				97F3E41E2DFE800800195F09 /* Protocols */,
 				975347A623C456E60070F583 /* BackgroundFactory.swift */,
 				970B257423A011A90058C8B0 /* GameViewController.swift */,
 				9733E0CF23CDBCE800B51E6B /* AudioPlayer.swift */,
@@ -175,9 +192,37 @@
 		9758F19D23C21F1B00F329E7 /* UI */ = {
 			isa = PBXGroup;
 			children = (
-				970B258623A01C8B0058C8B0 /* StdBtn.swift */,
+				02610B4914054A90961C6EBE /* ButtonStyle.swift */,
+				360BC4FB26BE704CC0DE0ABA /* ButtonEffects.swift */,
+				F78570E5E91D9AF39C75191C /* ButtonNode.swift */,
+				EC762D598C2AA9C324D8ECD5 /* ButtonBehavior.swift */,
 			);
 			path = UI;
+			sourceTree = "<group>";
+		};
+		97F3E4162DFE7FE200195F09 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				97F3E4152DFE7FE200195F09 /* GridPos.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		97F3E41A2DFE7FED00195F09 /* music */ = {
+			isa = PBXGroup;
+			children = (
+				97F3E4182DFE7FED00195F09 /* blueScorpion.mp3 */,
+				97F3E4192DFE7FED00195F09 /* tap.mp3 */,
+			);
+			path = music;
+			sourceTree = "<group>";
+		};
+		97F3E41E2DFE800800195F09 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				97F3E41D2DFE800800195F09 /* BtnProtocol.swift */,
+			);
+			path = Protocols;
 			sourceTree = "<group>";
 		};
 		AFE3A1421B2F2412F9BFED2B /* Frameworks */ = {
@@ -226,8 +271,6 @@
 				973DA1672DFB10E500542885 /* ButtnsTests */,
 			);
 			name = ButtnsTests;
-			packageProductDependencies = (
-			);
 			productName = ButtnsTests;
 			productReference = 973DA1662DFB10E500542885 /* ButtnsTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -278,6 +321,8 @@
 				970B257823A011A90058C8B0 /* Main.storyboard in Resources */,
 				9773623023CE07FA00C54AF5 /* tap.mp3 in Resources */,
 				970B257A23A011AA0058C8B0 /* Assets.xcassets in Resources */,
+				97F3E41B2DFE7FED00195F09 /* tap.mp3 in Resources */,
+				97F3E41C2DFE7FED00195F09 /* blueScorpion.mp3 in Resources */,
 				970B257D23A011AA0058C8B0 /* LaunchScreen.storyboard in Resources */,
 				9733E0D423CDBF1B00B51E6B /* blueScorpion.mp3 in Resources */,
 			);
@@ -322,6 +367,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				97F3E4172DFE7FE200195F09 /* GridPos.swift in Sources */,
 				9701B0BF23A0DCC900CD8489 /* LayoutPrinter.swift in Sources */,
 				9701B0C523A2336300CD8489 /* Constants.swift in Sources */,
 				970B257323A011A90058C8B0 /* GameScene.swift in Sources */,
@@ -335,13 +381,17 @@
 				975347A523C4539C0070F583 /* GameData.swift in Sources */,
 				9758F1A023C21F4E00F329E7 /* ButtonColor.swift in Sources */,
 				9733E0D023CDBCE800B51E6B /* AudioPlayer.swift in Sources */,
-				970B258723A01C8B0058C8B0 /* StdBtn.swift in Sources */,
 				976E5AAE23CF2F8600D3521F /* VibroManager.swift in Sources */,
 				97EF5E9F23A3CD6F0066F97D /* TimingFunctions.swift in Sources */,
 				975347A723C456E60070F583 /* BackgroundFactory.swift in Sources */,
 				9701B0C123A1125800CD8489 /* BehaviorFactory.swift in Sources */,
 				9701B0BD23A0D9A900CD8489 /* Level.swift in Sources */,
 				975347A923C458970070F583 /* SKTextureExtension.swift in Sources */,
+				95D16FC8DF565360BB9B5E92 /* ButtonStyle.swift in Sources */,
+				1417E53C12F72241897E51B5 /* ButtonEffects.swift in Sources */,
+				97F3E41F2DFE800800195F09 /* BtnProtocol.swift in Sources */,
+				75C186041B2C76463797DCFE /* ButtonNode.swift in Sources */,
+				52DFEC39F27F3C083A556983 /* ButtonBehavior.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

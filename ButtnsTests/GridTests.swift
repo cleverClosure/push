@@ -69,10 +69,10 @@ struct GridTests {
         
         let grid = createTestGrid(levelData: levelData)
         
-        #expect(grid.buttons[0][0] is StdBtn)
-        #expect(grid.buttons[0][1] is LockedBtn)
-        #expect(grid.buttons[1][0] is IndependentBtn)
-        #expect(grid.buttons[1][1] is EmptyBtn)
+        #expect(grid.buttons[0][0].type == .std)
+        #expect(grid.buttons[0][1].type == .locked)
+        #expect(grid.buttons[1][0].type == .independent)
+        #expect(grid.buttons[1][1].type == .empty)
     }
     
     @Test func gridInitialization_setsCorrectButtonPositions() {
@@ -165,10 +165,10 @@ struct GridTests {
         let btn10 = grid.getButton(pos: GridPos(1, 0))
         let btn11 = grid.getButton(pos: GridPos(1, 1))
         
-        #expect(btn00 is StdBtn)
-        #expect(btn01 is LockedBtn)
-        #expect(btn10 is IndependentBtn)
-        #expect(btn11 is EmptyBtn)
+        #expect(btn00?.type == .std)
+        #expect(btn01?.type == .locked)
+        #expect(btn10?.type == .independent)
+        #expect(btn11?.type == .empty)
     }
     
     @Test func getButton_invalidPosition_returnsNil() {
@@ -273,16 +273,20 @@ struct GridTests {
         let initial00 = btn00?.isPressed ?? false
         let initial01 = btn01?.isPressed ?? false
         
-        // Toggle multiple positions
-        grid.toggleState(pos: [GridPos(0, 0), GridPos(0, 1)])
+        // Initial buttons should be unpressed (false)
+        #expect(initial00 == false)
+        #expect(initial01 == false)
         
-        // Verify buttons were toggled (state changed)
-        #expect(btn00?.isPressed == !initial00)
-        #expect(btn01?.isPressed == !initial01)
+        // Toggle multiple positions with zero delay for synchronous testing
+        grid.toggleState(pos: [GridPos(0, 0), GridPos(0, 1)], initialDelay: 0)
         
-        // Verify level data was updated
-        #expect(grid.level.data[0][0].isPressed == !initial00)
-        #expect(grid.level.data[0][1].isPressed == !initial01)
+        // After toggle, buttons should be pressed (true)
+        #expect(btn00?.isPressed == true)
+        #expect(btn01?.isPressed == true)
+        
+        // Level data should also be updated to pressed (true)
+        #expect(grid.level.data[0][0].isPressed == true)
+        #expect(grid.level.data[0][1].isPressed == true)
     }
     
     @Test func toggleState_ignoresInvalidPositions() {
@@ -314,17 +318,17 @@ struct GridTests {
         let grid = createTestGrid(levelData: levelData)
         
         // Verify all buttons are created with correct types
-        #expect(grid.buttons[0][0] is StdBtn)
-        #expect(grid.buttons[0][1] is LockedBtn)
-        #expect(grid.buttons[0][2] is IndependentBtn)
+        #expect(grid.buttons[0][0].type == .std)
+        #expect(grid.buttons[0][1].type == .locked)
+        #expect(grid.buttons[0][2].type == .independent)
         
-        #expect(grid.buttons[1][0] is EmptyBtn)
-        #expect(grid.buttons[1][1] is StdBtn)
-        #expect(grid.buttons[1][2] is EmptyBtn)
+        #expect(grid.buttons[1][0].type == .empty)
+        #expect(grid.buttons[1][1].type == .std)
+        #expect(grid.buttons[1][2].type == .empty)
         
-        #expect(grid.buttons[2][0] is IndependentBtn)
-        #expect(grid.buttons[2][1] is LockedBtn)
-        #expect(grid.buttons[2][2] is StdBtn)
+        #expect(grid.buttons[2][0].type == .independent)
+        #expect(grid.buttons[2][1].type == .locked)
+        #expect(grid.buttons[2][2].type == .std)
     }
     
     @Test func largeGrid_handlesCorrectly() {
