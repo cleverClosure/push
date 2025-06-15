@@ -239,6 +239,25 @@ final class ButtonNode: SKShapeNode {
         behavior.attemptToggle(button: self, delay: delay)
     }
     
+    func shake() {
+        // Create shake animation
+        let moveLeft = SKAction.moveBy(x: -5, y: 0, duration: 0.05)
+        let moveRight = SKAction.moveBy(x: 10, y: 0, duration: 0.05)
+        let moveCenter = SKAction.moveBy(x: -5, y: 0, duration: 0.05)
+        
+        // Make the movements ease in/out for smoother animation
+        moveLeft.timingMode = .easeInEaseOut
+        moveRight.timingMode = .easeInEaseOut
+        moveCenter.timingMode = .easeInEaseOut
+        
+        // Create sequence and repeat
+        let shakeSequence = SKAction.sequence([moveLeft, moveRight, moveCenter])
+        let shakeAction = SKAction.repeat(shakeSequence, count: 2)
+        
+        // Run on self to shake the entire button
+        self.run(shakeAction)
+    }
+    
     // MARK: - Animations
     private func animatePress(duration: Double = 0.1, delay: Double = 0) {
         let wait = SKAction.wait(forDuration: delay)

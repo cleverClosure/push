@@ -34,6 +34,8 @@ struct StandardButtonBehavior: ButtonBehavior {
 struct LockedButtonBehavior: ButtonBehavior {
     func handleTap(button: ButtonNode) {
         // Locked buttons don't respond to direct taps
+        // Show shake animation to indicate they can't be pressed
+        button.shake()
     }
     
     func attemptToggle(button: ButtonNode, delay: Double) {
