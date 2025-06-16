@@ -1,8 +1,8 @@
-# BtnProto - Codebase Overview
+# PUSH - Codebase Overview
 
 ## Project Summary
 
-**BtnProto** is an iOS puzzle logic game built with SpriteKit where players must press all buttons on a grid. The game features three button types with unique behaviors:
+**PUSH** is an iOS puzzle logic game built with SpriteKit where players must press all buttons on a grid. The game features three button types with unique behaviors:
 
 - **Standard buttons** (cyan neon) - toggle adjacent buttons when pressed
 - **Locked buttons** (deep purple) - cannot be pressed directly, only toggled by neighbors  
@@ -14,7 +14,7 @@
 - **GameScene.swift**: Main game scene managing gameplay, grid, background, and restart
 - **Grid.swift**: Manages button grid layout and coordinates button interactions
 - **Level.swift**: Defines level data structures and tracks completion state
-- **Button Classes** (in BtnProto/UI/):
+- **Button Classes** (in PUSH/UI/):
   - **StdBtn**: Standard button
   - **LockedBtn**
   - **IndependentBtn**
@@ -57,5 +57,5 @@ Example: `3.1` = Independent button, pressed
 
 ## Build Commands
 ```bash
-xcodebuild -workspace BtnProto.xcworkspace -scheme BtnProto -configuration Debug -sdk iphonesimulator build
+xcodebuild -workspace PUSH.xcworkspace -scheme PUSH -configuration Debug -sdk iphonesimulator build
 ```

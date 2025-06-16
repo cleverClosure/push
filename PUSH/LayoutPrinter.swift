@@ -15,7 +15,7 @@ class LayoutPrinter {
     weak var parentNode: SKNode!
     var level: Level
     
-    var buttons: [[Btn]] = []
+    var buttons: [[any Btn]] = []
     
     var playRect: SKShapeNode!
     private let edge: CGFloat = Constant.Dimension.playRectEdge

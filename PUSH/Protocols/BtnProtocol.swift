@@ -9,7 +9,7 @@
 import SpriteKit
 
 protocol BtnDelegate: AnyObject {
-    func btnDidPress(_ btn: Btn, levelPos: GridPos, isPressed: Bool)
+    func btnDidPress(_ btn: any Btn, levelPos: GridPos, isPressed: Bool)
 }
 
 protocol Btn: SKShapeNode {

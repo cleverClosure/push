@@ -2,6 +2,6 @@
 <Workspace
    version = "1.0">
    <FileRef
-      location = "self:BtnProto.xcodeproj">
+      location = "self:PUSH.xcodeproj">
    </FileRef>
 </Workspace>

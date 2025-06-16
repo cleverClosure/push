@@ -9,7 +9,7 @@
 import SpriteKit
 
 protocol GridDelegate: AnyObject {
-    func gridBtnDidPress(_ grid: Grid, btn: Btn, pos: GridPos)
+    func gridBtnDidPress(_ grid: Grid, btn: any Btn, pos: GridPos)
 }
 
 class Grid: SKNode {
@@ -20,7 +20,7 @@ class Grid: SKNode {
         }
     }
     
-    var buttons: [[Btn]] = []
+    var buttons: [[any Btn]] = []
     lazy private var printer = LayoutPrinter(node: self, level: self.level)
     
     weak var delegate: GridDelegate?
@@ -71,7 +71,7 @@ class Grid: SKNode {
         return true
     }
     
-    func getButton(pos: GridPos) -> Btn? {
+    func getButton(pos: GridPos) -> (any Btn)? {
         guard posIsInsideBoundaries(pos) else {
             return nil
         }
@@ -129,7 +129,7 @@ extension Grid: BehaviorDelegate {
 
 
 extension Grid: BtnDelegate {
-    func btnDidPress(_ btn: Btn, levelPos: GridPos, isPressed: Bool) {
+    func btnDidPress(_ btn: any Btn, levelPos: GridPos, isPressed: Bool) {
         updateLevelData(pos: levelPos, isPressed: isPressed)
         delegate?.gridBtnDidPress(self, btn: btn, pos: levelPos)
     }

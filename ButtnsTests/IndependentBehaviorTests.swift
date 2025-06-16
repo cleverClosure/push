@@ -8,7 +8,7 @@
 
 import Testing
 import SpriteKit
-@testable import BtnProto
+@testable import PUSH
 
 struct IndependentBehaviorTests {
     

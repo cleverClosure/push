@@ -11,7 +11,7 @@ import UIKit
 
 class BtnFactory {
     
-    static func createBtn(type: BtnType, pos: CGPoint, levelPos: GridPos, isPressed: Bool? = nil, delay: Double = 0) -> Btn {
+    static func createBtn(type: BtnType, pos: CGPoint, levelPos: GridPos, isPressed: Bool? = nil, delay: Double = 0) -> any Btn {
         let size = CGSize(width: Constant.Dimension.btnSize, height: Constant.Dimension.btnSize)
         
         let style: ButtonStyle

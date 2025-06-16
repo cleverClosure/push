@@ -7,7 +7,7 @@
 //
 
 import Testing
-@testable import BtnProto
+@testable import PUSH
 
 struct BasicTests {
 

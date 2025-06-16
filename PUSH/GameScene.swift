@@ -102,7 +102,7 @@ class GameScene: SKScene {
 }
 
 extension GameScene: GridDelegate {
-    func gridBtnDidPress(_ grid: Grid, btn: Btn, pos: GridPos) {
+    func gridBtnDidPress(_ grid: Grid, btn: any Btn, pos: GridPos) {
         let behavior = BehaviorFactory.getBehaviour(btn.type, pos: pos)
         grid.performBehavior(behavior)
         grid.level.printLayout()

@@ -38,8 +38,7 @@
 		97F3E4172DFE7FE200195F09 /* GridPos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F3E4152DFE7FE200195F09 /* GridPos.swift */; };
 		97F3E41B2DFE7FED00195F09 /* tap.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 97F3E4192DFE7FED00195F09 /* tap.mp3 */; };
 		97F3E41C2DFE7FED00195F09 /* blueScorpion.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 97F3E4182DFE7FED00195F09 /* blueScorpion.mp3 */; };
-		97F3E41F2DFE800800195F09 /* BtnProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F3E41D2DFE800800195F09 /* BtnProtocol.swift */; };
-		E97B6398062EF845E008F832 /* Pods_BtnProto.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 63410FFEEBFDFDA292401CE2 /* Pods_BtnProto.framework */; };
+		97F3E41D2DFE800800195F10 /* BtnProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F3E41A2DFE800800195F10 /* BtnProtocol.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -48,22 +47,20 @@
 			containerPortal = 970B256123A011A90058C8B0 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 970B256823A011A90058C8B0;
-			remoteInfo = BtnProto;
+			remoteInfo = PUSH;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		02610B4914054A90961C6EBE /* ButtonStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonStyle.swift; sourceTree = "<group>"; };
 		360BC4FB26BE704CC0DE0ABA /* ButtonEffects.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonEffects.swift; sourceTree = "<group>"; };
-		63410FFEEBFDFDA292401CE2 /* Pods_BtnProto.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BtnProto.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		7E417C9DBDBC0D8925D014ED /* Pods-BtnProto.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BtnProto.release.xcconfig"; path = "Target Support Files/Pods-BtnProto/Pods-BtnProto.release.xcconfig"; sourceTree = "<group>"; };
 		9701B0BA23A0350200CD8489 /* BtnFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BtnFactory.swift; sourceTree = "<group>"; };
 		9701B0BC23A0D9A900CD8489 /* Level.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Level.swift; sourceTree = "<group>"; };
 		9701B0BE23A0DCC900CD8489 /* LayoutPrinter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutPrinter.swift; sourceTree = "<group>"; };
 		9701B0C023A1125800CD8489 /* BehaviorFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BehaviorFactory.swift; sourceTree = "<group>"; };
 		9701B0C223A11AE500CD8489 /* Grid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Grid.swift; sourceTree = "<group>"; };
 		9701B0C423A2336300CD8489 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
-		970B256923A011A90058C8B0 /* BtnProto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BtnProto.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		970B256923A011A90058C8B0 /* PUSH.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PUSH.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		970B256C23A011A90058C8B0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		970B257223A011A90058C8B0 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
 		970B257423A011A90058C8B0 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
@@ -87,8 +84,7 @@
 		97F3E4152DFE7FE200195F09 /* GridPos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridPos.swift; sourceTree = "<group>"; };
 		97F3E4182DFE7FED00195F09 /* blueScorpion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = blueScorpion.mp3; sourceTree = "<group>"; };
 		97F3E4192DFE7FED00195F09 /* tap.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = tap.mp3; sourceTree = "<group>"; };
-		97F3E41D2DFE800800195F09 /* BtnProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BtnProtocol.swift; sourceTree = "<group>"; };
-		A8751407ED585D1A30FA0884 /* Pods-BtnProto.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BtnProto.debug.xcconfig"; path = "Target Support Files/Pods-BtnProto/Pods-BtnProto.debug.xcconfig"; sourceTree = "<group>"; };
+		97F3E41A2DFE800800195F10 /* BtnProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BtnProtocol.swift; sourceTree = "<group>"; };
 		EC762D598C2AA9C324D8ECD5 /* ButtonBehavior.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonBehavior.swift; sourceTree = "<group>"; };
 		F78570E5E91D9AF39C75191C /* ButtonNode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonNode.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -102,7 +98,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E97B6398062EF845E008F832 /* Pods_BtnProto.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -116,36 +111,25 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		52EEC10B8725FBF63E13F3B8 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				A8751407ED585D1A30FA0884 /* Pods-BtnProto.debug.xcconfig */,
-				7E417C9DBDBC0D8925D014ED /* Pods-BtnProto.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		970B256023A011A90058C8B0 = {
 			isa = PBXGroup;
 			children = (
-				970B256B23A011A90058C8B0 /* BtnProto */,
+				970B256B23A011A90058C8B0 /* PUSH */,
 				973DA1672DFB10E500542885 /* ButtnsTests */,
 				970B256A23A011A90058C8B0 /* Products */,
-				52EEC10B8725FBF63E13F3B8 /* Pods */,
-				AFE3A1421B2F2412F9BFED2B /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
 		970B256A23A011A90058C8B0 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				970B256923A011A90058C8B0 /* BtnProto.app */,
+				970B256923A011A90058C8B0 /* PUSH.app */,
 				973DA1662DFB10E500542885 /* ButtnsTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		970B256B23A011A90058C8B0 /* BtnProto */ = {
+		970B256B23A011A90058C8B0 /* PUSH */ = {
 			isa = PBXGroup;
 			children = (
 				970B256C23A011A90058C8B0 /* AppDelegate.swift */,
@@ -177,7 +161,7 @@
 				9733E0D223CDBF0F00B51E6B /* music */,
 				970B257E23A011AA0058C8B0 /* Info.plist */,
 			);
-			path = BtnProto;
+			path = PUSH;
 			sourceTree = "<group>";
 		};
 		9733E0D223CDBF0F00B51E6B /* music */ = {
@@ -220,27 +204,18 @@
 		97F3E41E2DFE800800195F09 /* Protocols */ = {
 			isa = PBXGroup;
 			children = (
-				97F3E41D2DFE800800195F09 /* BtnProtocol.swift */,
+				97F3E41A2DFE800800195F10 /* BtnProtocol.swift */,
 			);
 			path = Protocols;
-			sourceTree = "<group>";
-		};
-		AFE3A1421B2F2412F9BFED2B /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				63410FFEEBFDFDA292401CE2 /* Pods_BtnProto.framework */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		970B256823A011A90058C8B0 /* BtnProto */ = {
+		970B256823A011A90058C8B0 /* PUSH */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 970B258123A011AA0058C8B0 /* Build configuration list for PBXNativeTarget "BtnProto" */;
+			buildConfigurationList = 970B258123A011AA0058C8B0 /* Build configuration list for PBXNativeTarget "PUSH" */;
 			buildPhases = (
-				336A9058A32250AD33FC3FFB /* [CP] Check Pods Manifest.lock */,
 				970B256523A011A90058C8B0 /* Sources */,
 				970B256623A011A90058C8B0 /* Frameworks */,
 				970B256723A011A90058C8B0 /* Resources */,
@@ -249,9 +224,9 @@
 			);
 			dependencies = (
 			);
-			name = BtnProto;
-			productName = BtnProto;
-			productReference = 970B256923A011A90058C8B0 /* BtnProto.app */;
+			name = PUSH;
+			productName = PUSH;
+			productReference = 970B256923A011A90058C8B0 /* PUSH.app */;
 			productType = "com.apple.product-type.application";
 		};
 		973DA1652DFB10E500542885 /* ButtnsTests */ = {
@@ -294,7 +269,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 970B256423A011A90058C8B0 /* Build configuration list for PBXProject "BtnProto" */;
+			buildConfigurationList = 970B256423A011A90058C8B0 /* Build configuration list for PBXProject "PUSH" */;
 			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -307,7 +282,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				970B256823A011A90058C8B0 /* BtnProto */,
+				970B256823A011A90058C8B0 /* PUSH */,
 				973DA1652DFB10E500542885 /* ButtnsTests */,
 			);
 		};
@@ -337,31 +312,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		336A9058A32250AD33FC3FFB /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-BtnProto-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		970B256523A011A90058C8B0 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -389,9 +339,9 @@
 				975347A923C458970070F583 /* SKTextureExtension.swift in Sources */,
 				95D16FC8DF565360BB9B5E92 /* ButtonStyle.swift in Sources */,
 				1417E53C12F72241897E51B5 /* ButtonEffects.swift in Sources */,
-				97F3E41F2DFE800800195F09 /* BtnProtocol.swift in Sources */,
 				75C186041B2C76463797DCFE /* ButtonNode.swift in Sources */,
 				52DFEC39F27F3C083A556983 /* ButtonBehavior.swift in Sources */,
+				97F3E41D2DFE800800195F10 /* BtnProtocol.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -407,7 +357,7 @@
 /* Begin PBXTargetDependency section */
 		973DA16B2DFB10E500542885 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 970B256823A011A90058C8B0 /* BtnProto */;
+			target = 970B256823A011A90058C8B0 /* PUSH */;
 			targetProxy = 973DA16A2DFB10E500542885 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -548,18 +498,17 @@
 		};
 		970B258223A011AA0058C8B0 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = A8751407ED585D1A30FA0884 /* Pods-BtnProto.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = F5PC84GW85;
-				INFOPLIST_FILE = BtnProto/Info.plist;
+				INFOPLIST_FILE = PUSH/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = ru.cleverClosure.BtnProto;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.cleverClosure.PUSH;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -568,18 +517,17 @@
 		};
 		970B258323A011AA0058C8B0 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7E417C9DBDBC0D8925D014ED /* Pods-BtnProto.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = F5PC84GW85;
-				INFOPLIST_FILE = BtnProto/Info.plist;
+				INFOPLIST_FILE = PUSH/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = ru.cleverClosure.BtnProto;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.cleverClosure.PUSH;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -608,7 +556,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BtnProto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BtnProto";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PUSH.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PUSH";
 			};
 			name = Debug;
 		};
@@ -633,14 +581,14 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BtnProto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BtnProto";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PUSH.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PUSH";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		970B256423A011A90058C8B0 /* Build configuration list for PBXProject "BtnProto" */ = {
+		970B256423A011A90058C8B0 /* Build configuration list for PBXProject "PUSH" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				970B257F23A011AA0058C8B0 /* Debug */,
@@ -649,7 +597,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		970B258123A011AA0058C8B0 /* Build configuration list for PBXNativeTarget "BtnProto" */ = {
+		970B258123A011AA0058C8B0 /* Build configuration list for PBXNativeTarget "PUSH" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				970B258223A011AA0058C8B0 /* Debug */,
