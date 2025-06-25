@@ -11,7 +11,7 @@ import SpriteKit
 
 class BackgroundFactory {
     static func getBackground(size: CGSize) -> SKSpriteNode {
-        let texture = SKTexture(size: size, startColor: SKColor(hex: 0x4DA59B), endColor: SKColor(hex: 0xF0A68A), grainIntensity: 0.05)
+        let texture = SKTexture(size: size, startColor: SKColor(hex: 0xF0A68A), endColor: SKColor(hex: 0x4DA59B), grainIntensity: 0.1)
         let sprite = SKSpriteNode(texture: texture)
         sprite.size = size
         sprite.color = .clear
